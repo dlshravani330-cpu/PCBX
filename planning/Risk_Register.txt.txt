@@ -1,0 +1,40 @@
+PCBX – PROJECT RISK REGISTER
+
+1. Risk: OpenCV may fail to detect PCB components correctly.
+   Impact: High
+   Probability: Medium
+   Mitigation: Test different PCB images and improve detection logic.
+
+2. Risk: Software installation or environment setup problems.
+   Impact: Medium
+   Probability: Medium
+   Mitigation: Maintain proper setup instructions and test dependencies.
+
+3. Risk: Machine Learning model may give inaccurate severity predictions.
+   Impact: High
+   Probability: Medium
+   Mitigation: Test the model with different datasets and validate predictions.
+
+4. Risk: Database connection failure.
+   Impact: High
+   Probability: Low
+   Mitigation: Check MongoDB connection and maintain backup records.
+
+5. Risk: Team member unavailability.
+   Impact: Medium
+   Probability: Medium
+   Mitigation: Distribute tasks and maintain communication among members.
+
+6. Risk: Project demonstration may fail.
+   Impact: High
+   Probability: Medium
+   Mitigation: Perform complete testing before the final presentation.
+
+7. Risk: Project completion delay.
+   Impact: Medium
+   Probability: Medium
+   Mitigation: Track tasks using Trello and review progress regularly.
+
+CONCLUSION:
+Identifying risks early helps the PCBX team reduce problems,
+improve project quality, and complete the project successfully.

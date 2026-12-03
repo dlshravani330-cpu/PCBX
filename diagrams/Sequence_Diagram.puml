@@ -1,0 +1,61 @@
+
+@startuml
+title Figure 5: PCBX Sequence Diagram - R5 Misplacement Inspection
+
+actor Engineer
+participant "React Frontend" as UI
+participant "FastAPI Backend" as API
+participant "Computer Vision Engine" as CV
+participant "Rule Engine" as Rule
+participant "Random Forest ML Model" as ML
+database "MongoDB" as DB
+
+Engineer -> UI: Select reference PCB
+Engineer -> UI: Introduce R5 misplacement
+Engineer -> UI: Click Start Inspection
+
+UI -> API: Send inspection request and PCB frame
+activate API
+
+API -> CV: Analyze PCB frame
+activate CV
+CV -> CV: Detect fiducials and align PCB
+CV -> CV: Measure R5 position and angle
+CV --> API: Return deviation measurements
+deactivate CV
+
+API -> Rule: Check component deviation
+activate Rule
+Rule -> Rule: Compare with reference limits
+Rule --> API: Return FAIL status
+deactivate Rule
+
+API -> ML: Predict defect severity
+activate ML
+ML -> ML: Analyze inspection features
+ML --> API: Return severity prediction
+deactivate ML
+
+API -> DB: Save inspection details
+DB --> API: Confirm saved record
+
+API --> UI: Return status, severity and explanation
+deactivate API
+
+UI --> Engineer: Display FAIL result and correction advice
+
+alt Engineer applies correction
+    Engineer -> UI: Apply suggested correction
+    UI -> API: Request re-inspection
+    API -> CV: Analyze corrected PCB
+    CV --> API: Return updated measurements
+    API -> Rule: Recheck component position
+    Rule --> API: Return updated status
+    API -> DB: Save re-inspection result
+    API --> UI: Return final inspection result
+    UI --> Engineer: Display updated result
+else Engineer does not apply correction
+    UI --> Engineer: Display pending correction advice
+end
+
+@enduml

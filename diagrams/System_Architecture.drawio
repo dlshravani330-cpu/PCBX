@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" modified="2026-12-02T00:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="pcbx-architecture" name="System Architecture">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="outer" value="PCBX SYSTEM DEPLOYMENT – LOCAL LAPTOP" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;strokeWidth=2;verticalAlign=top;align=center;fontStyle=1;fontSize=18;spacingTop=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="25" width="1300" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="pres_layer" value="1. PRESENTATION LAYER" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontStyle=1;fontSize=15;spacingTop=8;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="95" width="1220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pres_0" value="React + Vite&lt;br&gt;Browser User Interface" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="95.0" y="153" width="1170.0" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="app_layer" value="2. APPLICATION LAYER" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontStyle=1;fontSize=15;spacingTop=8;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="280" width="1220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="app_0" value="Inspection Engine" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="95.0" y="338" width="219.6" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="app_1" value="ML Engine" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="332.6" y="338" width="219.6" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="app_2" value="Explanation Engine" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="570.2" y="338" width="219.6" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="app_3" value="Correction Engine" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="807.8" y="338" width="219.6" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="app_4" value="Functional Engine" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1045.4" y="338" width="219.6" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="proc_layer" value="3. PROCESSING LAYER" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontStyle=1;fontSize=15;spacingTop=8;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="465" width="1220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="proc_0" value="OpenCV&lt;br&gt;Image Measurement" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="95.0" y="523" width="576.0" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="proc_1" value="Scikit-learn&lt;br&gt;Random Forest" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="689.0" y="523" width="576.0" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="data_layer" value="4. DATA LAYER" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;verticalAlign=top;align=left;fontStyle=1;fontSize=15;spacingTop=8;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="650" width="1220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="data_0" value="MongoDB&lt;br&gt;Inspection Records" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="95.0" y="708" width="1170.0" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="API requests / responses" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="pres_0" target="app_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Image analysis and ML processing" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="app_0" target="proc_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Inspection data storage / retrieval" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="proc_0" target="data_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Results and explanations" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="app_0" target="pres_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Stored reference / inspection data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" edge="1" parent="1" source="data_0" target="proc_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

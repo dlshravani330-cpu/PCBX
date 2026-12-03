@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="OahPoM-aUnrXmGMhD-TD">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LVcV-83A6APFrPqWhJA2-7" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-10" connectable="0" parent="LVcV-83A6APFrPqWhJA2-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Detected Fiducial Points" vertex="1">
+          <mxGeometry relative="1" x="-0.26" y="1" as="geometry">
+            <mxPoint x="-1" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="3.1 Detect Fiducials" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-9" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-12" connectable="0" parent="LVcV-83A6APFrPqWhJA2-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Measured Component Positions and Angles" vertex="1">
+          <mxGeometry relative="1" x="-0.11" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="3.3 Measure Geometry" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-8" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-11" connectable="0" parent="LVcV-83A6APFrPqWhJA2-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Alignment Transformation Data" vertex="1">
+          <mxGeometry relative="1" x="0.09" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="3.2 Compute Homography" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-13" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-14" connectable="0" parent="LVcV-83A6APFrPqWhJA2-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0Deviation Values (mm)&amp;nbsp;&lt;div&gt;and Angle Error (degrees)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.26" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="3.4 Calculate Deviation" vertex="1">
+          <mxGeometry height="50" width="120" x="340" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-30" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-31" connectable="0" parent="LVcV-83A6APFrPqWhJA2-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Inspection Results,&amp;nbsp;&lt;div&gt;Deviation and Final Status&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.7858" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="3.5 Decide Status (PASS / REVIEW / FAIL)" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-17" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-19" connectable="0" parent="LVcV-83A6APFrPqWhJA2-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Virtual PCB Frame" vertex="1">
+          <mxGeometry relative="1" x="-0.1589" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="2. Generate Virtual Frame" vertex="1">
+          <mxGeometry height="40" width="120" x="100" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-21" edge="1" parent="1" source="LVcV-83A6APFrPqWhJA2-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LVcV-83A6APFrPqWhJA2-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-22" connectable="0" parent="LVcV-83A6APFrPqWhJA2-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Corrected PCB for&lt;div&gt;&amp;nbsp;Re-inspection&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3133" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="5. Correct and Re-inspect" vertex="1">
+          <mxGeometry height="40" width="110" x="100" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4. Predict Severity and Explain" vertex="1">
+          <mxGeometry height="40" width="120" x="700" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-25" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.593;entryY=1.065;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="562.4" as="sourcePoint" />
+            <mxPoint x="761.1600000000001" y="489.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-26" connectable="0" parent="LVcV-83A6APFrPqWhJA2-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Inspection Measurements&lt;div&gt;&amp;nbsp;and Defect Results&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4859" y="-2" as="geometry">
+            <mxPoint x="-28" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-27" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="D2 – Inspections" vertex="1">
+          <mxGeometry height="30" width="100" x="600" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="LVcV-83A6APFrPqWhJA2-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h3&gt;&lt;b&gt;Figure 4: DFD Level 2 – Process 3 (Inspect Board)&lt;/b&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="460" x="170" y="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
